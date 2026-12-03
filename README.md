@@ -1,6 +1,6 @@
 # 100 anni, una notte · #Ferragamo100
 
-**Sito online:** https://dnassir5-cmd.github.io/ferragamo100-landing/
+**Sito online:** https://nicobarbisotti-oss.github.io/-Ferragamo100-landing/
 
 Concept di landing page per un progetto accademico sulla campagna del centenario Ferragamo (1927 → 2027). Non è un sito ufficiale e non è affiliato a Salvatore Ferragamo S.p.A.: marchio e nomi appartengono ai rispettivi proprietari. Il form è dimostrativo e non invia i dati da nessuna parte. La pagina è esclusa dai motori di ricerca.
 
