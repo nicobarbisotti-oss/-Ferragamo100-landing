@@ -1,0 +1,36 @@
+/* Ferragamo 100 · v2 — UNICA fonte di colori, font e misure */
+:root{
+  --black:#000;
+  --ink:#0b0b0b;
+  --white:#fff;
+  --grey-1:#f2f0ed;
+  --grey-3:#bdbab6;
+  --grey-5:#8f8b87;     /* testo secondario su nero */
+  --grey-7:#55524f;     /* testo secondario su bianco */
+  --line-dark:rgba(255,255,255,.22);
+  --line-light:rgba(0,0,0,.14);
+
+  /* Brand: rosso Ferragamo, solo come accento (allineare al codice ufficiale) */
+  --red:#da291c;        /* rosso Ferragamo (vicino al Pantone del marchio, da confermare con il brand book) */
+  --red-soft:#ff7a66;   /* rosso leggibile su nero */
+
+  /* Feedback */
+  --error:#ff8a8a; --error-on-light:#b3261e;
+  --ok:#7fd49b;
+
+  /* Tipografia: DM Serif Display (titoli, leggibile anche grande) + Manrope (testo) */
+  --serif:"DM Serif Display",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",-apple-system,"SF Pro Text",system-ui,sans-serif;
+  --fs-hero:clamp(120px,21vw,360px);
+  --fs-h2:clamp(54px,7vw,112px);
+  --fs-h3:clamp(36px,4.6vw,72px);
+  --fs-h4:clamp(30px,3.6vw,58px);
+  --fs-h5:clamp(24px,2.4vw,36px);
+  --fs-p:clamp(16px,1vw + .45rem,21px);
+  --fs-small:15px;
+
+  --rail:64px;
+  --topbar:52px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --ease-out:cubic-bezier(.16,1,.3,1);
+}

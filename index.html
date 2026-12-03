@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ferragamo 100 · 21:00</title>
+<meta name="description" content="100 anni, una notte. Firenze, palazzo di Salvatore: trenta ospiti, la capsule dei 100 anni, il percorso 1927 → 2027. Prova i pezzi in boutique o accedi prima di tutti online.">
+<meta name="theme-color" content="#000000">
+<meta name="robots" content="noindex, nofollow"><!-- progetto accademico: fuori dai motori di ricerca -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ferragamo 100 · 21:00">
+<meta property="og:description" content="100 anni, una notte. #Ferragamo100">
+<meta property="og:image" content="https://dnassir5-cmd.github.io/ferragamo100-landing/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="rail-dark">
+<a class="skip" href="#prenota" data-i18n="skip">Vai alla prenotazione</a>
+
+<!-- ============ RAIL (desktop: colonna a sinistra · mobile: barra in alto) ============ -->
+<header class="rail" id="rail">
+  <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Ferragamo · 100 anni, una notte · 1927 → 2027 · #Ferragamo100 · </span>
+      <span>Ferragamo · 100 anni, una notte · 1927 → 2027 · #Ferragamo100 · </span>
+    </div>
+  </div>
+  <a class="rail-home" href="#top" aria-label="Ferragamo, inizio pagina">F</a>
+  <div class="lang" role="group" aria-label="Lingua / Language">
+    <button type="button" data-lang="it" aria-pressed="true">IT</button>
+    <button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+</header>
+
+<!-- ============ MENU A TUTTO SCHERMO ============ -->
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menu principale">
+    <p class="menu-k" data-i18n="menu.k1">100 anni, una notte</p>
+    <a href="#top" data-i18n="menu.21">21:00</a>
+    <a href="#cena" data-i18n="menu.cena">La Cena</a>
+    <a href="#percorso">1927 → 2027</a>
+    <a href="#capsule" data-i18n="menu.capsule">La Capsule</a>
+    <p class="menu-k" data-i18n="menu.k2">Due modi, zero pressioni</p>
+    <a href="#prenota" data-mode-link="reserve">Reserve &amp; Try</a>
+    <a href="#prenota" data-mode-link="early">Early Access</a>
+  </nav>
+  <div class="menu-foot">
+    <a href="https://www.ferragamo.com/shop/ita/it" target="_blank" rel="noopener">Ferragamo</a>
+    <a href="https://www.ferragamo.com/shop/ita/it/privacy-policy" target="_blank" rel="noopener">Privacy</a>
+    <a href="https://www.ferragamo.com/shop/ita/it/cookie-policy" target="_blank" rel="noopener">Cookie Policy</a>
+    <a href="https://www.instagram.com/ferragamo/" target="_blank" rel="noopener">@ferragamo</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO · 21:00 ============ -->
+  <section class="hero" data-theme="dark">
+    <div class="media bg" data-src="assets/img/hero.jpg" data-video="assets/video/hero.mp4" data-tone="night" data-label="Video · la tavola alle 21:00"></div>
+    <div class="shade"></div>
+    <div class="hero-top">
+      <p class="h5 stagger" data-i18n="hero.tag">100 anni, una notte</p>
+      <a class="scroll-cue" href="#cena"><span class="cue-ico" aria-hidden="true">↓</span> <span data-i18n="hero.cue">Scorri per scoprire di più</span></a>
+    </div>
+    <h1 class="hero-title"><span class="sr" data-i18n="hero.sr">Alle 21:00 tutti pubblicano insieme</span><span class="digits" aria-hidden="true"><span>2</span><span>1</span><span class="red">:</span><span>0</span><span>0</span></span></h1>
+    <div class="hero-meta">
+      <p class="hashtag">#Ferragamo100</p>
+      <p data-i18n="hero.place">Palazzo di Salvatore · Firenze</p>
+      <p class="clock"><span data-i18n="hero.clock">Ora a Firenze</span> <time id="clock">--:--</time></p>
+      <p class="guest" id="guestLine" hidden></p>
+    </div>
+  </section>
+
+  <!-- ============ CAPITOLI (pannelli che si sovrappongono) ============ -->
+  <div class="chapters" id="cena">
+    <article class="chapter" data-theme="dark">
+      <div class="ch-inner">
+        <div class="media bg" data-src="assets/img/cap-cena.jpg" data-video="assets/video/cena.mp4" data-tone="red" data-label="La tavola · 30 ospiti"></div>
+        <div class="ch-shade"></div>
+        <p class="ch-num"><span>01</span> / 03</p>
+        <div class="ch-main">
+          <h2 class="ch-title"><span class="line"><span data-i18n="ch1.t1">La</span></span><span class="line"><span data-i18n="ch1.t2">Cena</span></span></h2>
+          <p class="ch-tag" data-i18n="ch1.tag">Trenta ospiti, una sola tavola</p>
+        </div>
+        <div class="ch-meta">
+          <p class="ch-when" data-i18n="ch1.when">Una notte</p>
+          <p data-i18n="ch1.where">Palazzo di Salvatore, Firenze</p>
+          <a class="more" href="#ventuno"><span aria-hidden="true">↪</span> <span data-i18n="more">Scopri di più</span></a>
+        </div>
+      </div>
+    </article>
+    <article class="chapter" data-theme="dark">
+      <div class="ch-inner">
+        <div class="media bg" data-src="assets/img/cap-percorso.jpg" data-video="assets/video/percorso.mp4" data-tone="stone" data-label="L'allestimento museale"></div>
+        <div class="ch-shade"></div>
+        <p class="ch-num"><span>02</span> / 03</p>
+        <div class="ch-main">
+          <h2 class="ch-title"><span class="line"><span>1927 <span class="red">→</span></span></span><span class="line"><span>2027</span></span></h2>
+          <p class="ch-tag" data-i18n="ch2.tag">Un museo per una notte</p>
+        </div>
+        <div class="ch-meta">
+          <p class="ch-when" data-i18n="ch2.when">Il percorso</p>
+          <p data-i18n="ch2.where">Brevetti, calzature e capi d'archivio</p>
+          <a class="more" href="#percorso"><span aria-hidden="true">↪</span> <span data-i18n="more">Scopri di più</span></a>
+        </div>
+      </div>
+    </article>
+    <article class="chapter" data-theme="dark">
+      <div class="ch-inner">
+        <div class="media bg" data-src="assets/img/cap-capsule.jpg" data-video="assets/video/capsule.mp4" data-tone="night" data-label="La capsule indossata"></div>
+        <div class="ch-shade"></div>
+        <p class="ch-num"><span>03</span> / 03</p>
+        <div class="ch-main">
+          <h2 class="ch-title"><span class="line"><span data-i18n="ch3.t1">La</span></span><span class="line"><span data-i18n="ch3.t2">Capsule</span></span></h2>
+          <p class="ch-tag" data-i18n="ch3.tag">Indossata da tutti</p>
+        </div>
+        <div class="ch-meta">
+          <p class="ch-when" data-i18n="ch3.when">100 anni</p>
+          <p data-i18n="ch3.where">Visto alla Cena</p>
+          <a class="more" href="#capsule"><span aria-hidden="true">↪</span> <span data-i18n="more">Scopri di più</span></a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- ============ RACCONTO ORIZZONTALE · 1927 → 2027 ============ -->
+  <section class="hs" id="percorso" data-theme="light" aria-label="Il percorso 1927 → 2027">
+    <div class="hs-sticky">
+      <div class="hs-track" id="hsTrack">
+
+        <div class="panel p-intro">
+          <h2 class="h3 reveal" data-i18n="hs.title">Firenze, dove tutto comincia</h2>
+          <div class="p-intro-img media" data-src="assets/img/archivio-firenze.jpg" data-tone="sepia" data-label="Archivio · la prima bottega" data-speed="-0.15"></div>
+          <p class="paragraph reveal" data-i18n="hs.p">Nel 1927 Salvatore torna da Hollywood e apre la sua bottega a Firenze. Cento anni dopo, la notte dei 100 anni trasforma il suo palazzo in un museo: calzature, capi e brevetti d'archivio, ognuno accanto alla sua reinterpretazione di oggi.</p>
+        </div>
+
+        <div class="panel p-collage">
+          <div class="float media" style="--x:3%;--y:8%;--w:16vw;--r:3/2" data-speed=".35" data-src="assets/img/float-1.jpg" data-tone="sepia" data-label="Forme in legno"></div>
+          <div class="float media" style="--x:22%;--y:56%;--w:10vw;--r:3/4" data-speed="-.2" data-src="assets/img/float-7.jpg" data-tone="sepia" data-label="Salvatore Ferragamo"></div>
+          <div class="float media" style="--x:30%;--y:4%;--w:11vw;--r:3/4" data-speed=".15" data-src="assets/img/float-2.jpg" data-tone="sepia" data-label="Hollywood, 1923"></div>
+          <div class="float media" style="--x:44%;--y:60%;--w:15vw;--r:4/3" data-speed=".25" data-src="assets/img/float-3.jpg" data-tone="sepia" data-label="Studi di Hollywood, 1922"></div>
+          <div class="float media" style="--x:52%;--y:6%;--w:13vw;--r:4/3" data-speed="-.1" data-src="assets/img/float-6.jpg" data-tone="sepia" data-label="Hollywood, anni Venti"></div>
+          <div class="float media" style="--x:68%;--y:10%;--w:9vw;--r:2/4" data-speed="-.3" data-src="assets/img/float-4.jpg" data-tone="sepia" data-label="Stivali, 1925"></div>
+          <div class="float media" style="--x:80%;--y:54%;--w:16vw;--r:3/2" data-speed=".2" data-src="assets/img/float-5.jpg" data-tone="sepia" data-label="Palazzo Spini Feroni"></div>
+          <p class="collage-line h4" data-speed="-.45" data-i18n="hs.line">Un museo per una notte</p>
+        </div>
+
+        <div class="panel p-black">
+          <h2 class="h4 reveal" data-i18n="hs.b.title">Brevetti, forme, Hollywood</h2>
+          <p class="paragraph reveal" data-i18n="hs.b.p">Oltre trecentocinquanta brevetti, le forme in legno delle star, gli schizzi a matita. Il percorso mette a confronto diretto i pezzi del 1927 e le loro versioni del 2027, e rende visibile un secolo di invenzione.</p>
+          <p class="echo h3" data-speed="-.25" aria-hidden="true" data-i18n="hs.b.echo">Un secolo di invenzione</p>
+        </div>
+
+        <!-- Tappe del percorso: generate da js/main.js (CONTENT.stations) -->
+        <div class="stations-slot" id="stations"></div>
+
+        <div class="panel p-end">
+          <h2 class="h3 reveal" data-i18n="hs.end">Tra archivio e domani</h2>
+          <a class="more more-dark" href="#capsule"><span aria-hidden="true">↪</span> <span data-i18n="hs.end.cta">Scopri la capsule</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 21:00 · TUTTI INSIEME ============ -->
+  <section class="ventuno" id="ventuno" data-theme="dark">
+    <div class="v-text">
+      <p class="small-caps hashtag">#Ferragamo100</p>
+      <h2 class="h2 reveal" data-i18n="v.title">Un solo istante</h2>
+      <p class="paragraph reveal" data-i18n="v.p">Alle 21:00 i trenta ospiti hanno pubblicato insieme, dal palazzo di Firenze, con la capsule dei 100 anni addosso. Vlog, reel, storie: la notte raccontata da chi c'era.</p>
+      <a class="more" href="https://www.instagram.com/explore/tags/ferragamo100/" target="_blank" rel="noopener"><span aria-hidden="true">↪</span> <span data-i18n="v.cta">Guarda #Ferragamo100</span></a>
+    </div>
+    <div class="reels">
+      <div class="reel media" data-src="assets/img/reel-1.jpg" data-video="assets/video/reel-1.mp4" data-tone="night" data-label="Reel ospite"></div>
+      <div class="reel media" data-src="assets/img/reel-2.jpg" data-video="assets/video/reel-2.mp4" data-tone="red" data-label="Storia ospite"></div>
+      <div class="reel media" data-src="assets/img/reel-3.jpg" data-video="assets/video/reel-3.mp4" data-tone="night" data-label="Vlog ospite"></div>
+    </div>
+  </section>
+
+  <!-- ============ CAPSULE ============ -->
+  <section class="capsule" id="capsule" data-theme="light">
+    <div class="cap-head">
+      <h2 class="h3 reveal" data-i18n="cap.title">Visto alla Cena</h2>
+      <p class="paragraph reveal" data-i18n="cap.p">I pezzi della capsule dei 100 anni indossati dagli ospiti. Scegline fino a due: li troverai pronti in boutique, oppure in cima alla tua lista Early Access.</p>
+    </div>
+    <ul class="looks" id="looks"></ul>
+  </section>
+
+  <!-- ============ PRENOTA / EARLY ACCESS ============ -->
+  <section class="book" id="prenota" data-theme="dark" aria-labelledby="bookTitle">
+    <p class="small-caps" data-i18n="book.k">Due modi, zero pressioni</p>
+    <h2 class="sr" id="bookTitle" data-i18n="book.sr">Scegli come vivere la capsule</h2>
+    <div class="modes" role="tablist" aria-label="Scegli l'opzione">
+      <button type="button" role="tab" id="tab-reserve" aria-controls="leadForm" aria-selected="true" data-mode="reserve">Reserve &amp; Try</button>
+      <button type="button" role="tab" id="tab-early" aria-controls="leadForm" aria-selected="false" data-mode="early">Early Access</button>
+    </div>
+    <p class="mode-desc" id="modeDesc"></p>
+
+    <div class="form-wrap">
+      <form id="leadForm" role="tabpanel" aria-labelledby="tab-reserve" novalidate>
+        <input type="hidden" name="mode" value="reserve">
+        <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+
+        <fieldset class="field">
+          <legend><span data-i18n="f.models">Modello d'interesse</span> <span class="count" id="modelCount">0/2</span></legend>
+          <div class="chips" id="modelChips"></div>
+          <p class="err" id="e-models" hidden></p>
+        </fieldset>
+
+        <fieldset class="field" data-only="reserve">
+          <legend data-i18n="f.boutique">Boutique</legend>
+          <div class="chips chips-4">
+            <label class="chip"><input type="radio" name="boutique" value="Milano"><span>Milano</span></label>
+            <label class="chip"><input type="radio" name="boutique" value="Firenze"><span>Firenze</span></label>
+            <label class="chip"><input type="radio" name="boutique" value="Roma"><span>Roma</span></label>
+            <label class="chip"><input type="radio" name="boutique" value="Venezia"><span>Venezia</span></label>
+          </div>
+          <p class="err" id="e-boutique" hidden></p>
+        </fieldset>
+
+        <div class="row" data-only="reserve">
+          <div class="field">
+            <label for="date" data-i18n="f.date">Giorno</label>
+            <input type="date" id="date" name="date">
+            <p class="err" id="e-date" hidden></p>
+          </div>
+          <div class="field">
+            <label for="slot" data-i18n="f.slot">Fascia oraria</label>
+            <select id="slot" name="slot">
+              <option value="" data-i18n="f.slot.ph">Scegli</option>
+              <option>10:30 – 11:30</option><option>11:30 – 12:30</option>
+              <option>14:30 – 15:30</option><option>15:30 – 16:30</option>
+              <option>16:30 – 17:30</option><option>17:30 – 18:30</option>
+            </select>
+            <p class="err" id="e-slot" hidden></p>
+          </div>
+        </div>
+
+        <div class="field" data-only="early">
+          <label for="city" data-i18n="f.city">Città</label>
+          <input type="text" id="city" name="city" autocomplete="address-level2" placeholder="Milano" list="cities">
+          <datalist id="cities"><option value="Milano"><option value="Firenze"><option value="Roma"><option value="Venezia"><option value="Napoli"><option value="Torino"></datalist>
+          <p class="err" id="e-city" hidden></p>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="name" data-i18n="f.name">Nome</label>
+            <input type="text" id="name" name="name" autocomplete="name" placeholder="Giulia Rossi">
+            <p class="err" id="e-name" hidden></p>
+          </div>
+          <div class="field">
+            <label for="contact" data-i18n="f.contact">Email o telefono</label>
+            <input type="text" id="contact" name="contact" inputmode="email" autocomplete="email" placeholder="giulia@email.it">
+            <p class="err" id="e-contact" hidden></p>
+          </div>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" name="marketing" value="yes">
+          <span data-i18n="f.marketing">Voglio ricevere la newsletter Ferragamo con novità, inviti ed eventi.</span>
+        </label>
+        <p class="legal" data-i18n-html="f.legal">Inviando il modulo dichiari di aver letto l'<a href="https://www.ferragamo.com/shop/ita/it/privacy-policy" target="_blank" rel="noopener">informativa privacy</a>. Nessun obbligo d'acquisto.</p>
+
+        <button class="submit" type="submit" id="submitBtn"><span id="submitLabel">Prenota la prova</span></button>
+        <p class="form-msg" id="formMsg" role="alert" hidden></p>
+      </form>
+
+      <div class="done" id="done" hidden tabindex="-1">
+        <p class="small-caps" id="doneKicker"></p>
+        <h3 class="h3" id="doneTitle"></h3>
+        <p class="paragraph" id="doneText"></p>
+        <button type="button" class="submit" id="icsBtn" hidden data-i18n="done.ics">Aggiungi al calendario</button>
+        <button type="button" class="more" id="againBtn"><span aria-hidden="true">↪</span> <span data-i18n="done.again">Torna al modulo</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq" data-theme="light" aria-labelledby="faqTitle">
+    <h2 class="h4" id="faqTitle" data-i18n="faq.title">Domande frequenti</h2>
+    <details><summary data-i18n="faq.q1">Devo acquistare se prenoto la prova?</summary><p data-i18n="faq.a1">No. Reserve &amp; Try serve solo a trovare i modelli pronti nella tua taglia. Nessun obbligo d'acquisto.</p></details>
+    <details><summary data-i18n="faq.q2">Quando apre l'Early Access?</summary><p data-i18n="faq.a2">48 ore prima del lancio ufficiale online. Ti avvisiamo con un messaggio e un link personale.</p></details>
+    <details><summary data-i18n="faq.q3">Posso cambiare boutique o orario?</summary><p data-i18n="faq.a3">Sì: rispondi al messaggio di conferma o contatta il Client Service e spostiamo l'appuntamento.</p></details>
+  </section>
+</main>
+
+<footer class="footer" data-theme="dark">
+  <p class="footer-word">Ferragamo</p>
+  <nav aria-label="Link legali">
+    <a href="https://www.ferragamo.com/shop/ita/it/privacy-policy" target="_blank" rel="noopener">Privacy</a>
+    <a href="https://www.ferragamo.com/shop/ita/it/cookie-policy" target="_blank" rel="noopener">Cookie Policy</a>
+    <a href="https://www.instagram.com/ferragamo/" target="_blank" rel="noopener">@ferragamo</a>
+  </nav>
+  <p class="footer-legal" data-i18n="footer.legal">Concept di progetto accademico · non affiliato a Salvatore Ferragamo S.p.A. · #Ferragamo100</p>
+  <details class="credits"><summary>Crediti fotografici</summary><ul id="credits"><li>Museo ferragamo, mostra 1927 il ritorno in italia 02.jpg — Francesco Bini · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Museo_ferragamo%2C_mostra_1927_il_ritorno_in_italia_02.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Museo Ferragamo - forme.jpg — Esther · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Museo_Ferragamo_-_forme.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore ferragamo (attr.), décolleté, 1923-24.jpg — Francesco Bini · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_ferragamo_%28attr.%29%2C_d%C3%A9collet%C3%A9%2C_1923-24.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Hollywood-Studios-1922.jpg — Autore sconosciuto · Pubblico dominio · <a href="https://commons.wikimedia.org/wiki/File:Hollywood-Studios-1922.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore ferragamo, stivali indiana, 1925 (riproduzione moderna).jpg — Francesco Bini · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_ferragamo%2C_stivali_indiana%2C_1925_%28riproduzione_moderna%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Palazzo Spini Feroni.jpg — John Samuel · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Palazzo_Spini_Feroni.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Hollywood and cahuenga 1920s.jpg — Autore sconosciuto · Pubblico dominio · <a href="https://commons.wikimedia.org/wiki/File:Hollywood_and_cahuenga_1920s.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore Ferragamo.jpg — Autore sconosciuto · Pubblico dominio · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_Ferragamo.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore ferragamo, décolleté fortuna, 1927 (ripoduzione moderna).jpg — Francesco Bini · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_ferragamo%2C_d%C3%A9collet%C3%A9_fortuna%2C_1927_%28ripoduzione_moderna%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Shoes by Salvatore Ferragamo.jpg — Ben · CC BY-SA 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Shoes_by_Salvatore_Ferragamo.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore ferragamo, sandalo per judy garland, 1938.JPG — Sailko · CC BY 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_ferragamo%2C_sandalo_per_judy_garland%2C_1938.JPG" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore ferragamo, sandalo, 1930, 01.jpg — Francesco Bini · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_ferragamo%2C_sandalo%2C_1930%2C_01.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore ferragamo, décolleté creata per pol negri, 1928.jpg — Francesco Bini · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_ferragamo%2C_d%C3%A9collet%C3%A9_creata_per_pol_negri%2C_1928.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore ferragamo, décolleté iride, 1930.jpg — Francesco Bini · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_ferragamo%2C_d%C3%A9collet%C3%A9_iride%2C_1930.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore Ferragamo for Judy Garland..jpg — Sheila Thomson · CC BY 3.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_Ferragamo_for_Judy_Garland..jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore ferragamo, sandalo, 1930, 02.jpg — Francesco Bini · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_ferragamo%2C_sandalo%2C_1930%2C_02.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore ferragamo, sandalo, 1927-30.jpg — Francesco Bini · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_ferragamo%2C_sandalo%2C_1927-30.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore ferragamo, décolleté labirinto, 1927-30.jpg — Francesco Bini · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_ferragamo%2C_d%C3%A9collet%C3%A9_labirinto%2C_1927-30.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Via Tornabuoni sera.jpg — Photo2023 · CC BY 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Via_Tornabuoni_sera.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Via de&#x27; Tornabuoni 2 angolo lungarno degli acciaiuoli, palazzo spini feroni, 02.jpg — Francesco Bini · CC BY-SA 4.0 · <a href="https://commons.wikimedia.org/wiki/File:Via_de%27_Tornabuoni_2_angolo_lungarno_degli_acciaiuoli%2C_palazzo_spini_feroni%2C_02.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Museo Salvatore Ferragamo.jpg — Mattes · Pubblico dominio · <a href="https://commons.wikimedia.org/wiki/File:Museo_Salvatore_Ferragamo.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li><li>Salvatore Ferragamo - Store (51396509565).jpg — ajay_suresh · CC BY 2.0 · <a href="https://commons.wikimedia.org/wiki/File:Salvatore_Ferragamo_-_Store_%2851396509565%29.jpg" target="_blank" rel="noopener">Wikimedia Commons</a></li></ul></details>
+</footer>
+
+<div class="sticky" id="sticky" aria-hidden="true">
+  <a href="#prenota" data-mode-link="reserve" tabindex="-1" data-i18n="sticky.r">Prova in boutique</a>
+  <a href="#prenota" data-mode-link="early" tabindex="-1">Early Access</a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
